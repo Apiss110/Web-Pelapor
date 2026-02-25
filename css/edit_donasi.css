@@ -1,0 +1,119 @@
+/* === GLOBAL STYLES === */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* === FORM CONTAINER === */
+.form-container {
+  max-width: 600px;
+  background: #fff;
+  margin: 60px auto;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.6s ease;
+}
+
+/* === TITLE === */
+.form-container h2 {
+  text-align: center;
+  color: #3949ab;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+/* === LABELS & INPUTS === */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+  margin-bottom: 18px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #5c6bc0;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(92, 107, 192, 0.3);
+  outline: none;
+}
+
+/* === BUTTON === */
+button {
+  width: 100%;
+  background: linear-gradient(135deg, #5c6bc0, #64b5f6);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+  transform: scale(1.02);
+}
+
+/* === FILE INPUT CUSTOM === */
+input[type="file"] {
+  background: #fafafa;
+  border: 2px dashed #ccc;
+  padding: 10px;
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: #5c6bc0;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+  .form-container {
+    margin: 30px 20px;
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}

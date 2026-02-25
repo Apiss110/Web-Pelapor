@@ -1,0 +1,62 @@
+Konsep Proyek: “Sistem Pengaduan Masyarakat”
+
+Gaya: Modern Clean
+Responsif: Ya (Desktop, Tablet, Mobile)
+Tema Warna: Blue-Grey Trustful
+Palet utama (rencana):
+🩵 Primary: #607D8B (Blue Grey)
+💙 Accent: #2196F3 (Soft Trust Blue)
+⚪ Background: #ECEFF1
+⚫ Text utama: #263238
+🔵 Button hover: #1565C0
+🧱 Struktur Halaman (semua halaman yang akan ada di Figma template)
+
+Login Page
+Logo & judul sistem
+Input: username, password
+Tombol: Login
+Link kecil: “Belum punya akun? Daftar di sini.”
+
+Register Page
+Form lengkap (Nama, Username, Email, Password, Konfirmasi Password)
+Tombol: Daftar Sekarang
+Link kecil ke halaman login
+
+Dashboard Admin
+Sidebar navigasi (Dashboard, Data Pengaduan, Data Masyarakat, Petugas, Laporan, Logout)
+Card statistik (Total Laporan, Laporan Baru, Laporan Selesai, dll)
+Ringkasan tabel laporan terbaru
+
+Dashboard Masyarakat (User)
+Sidebar: Buat Laporan, Riwayat Laporan, Profil
+Tombol: “+ Buat Pengaduan Baru”
+Tabel riwayat laporan user
+
+Form Pengaduan Bar
+Input: Judul Laporan, Kategori, Deskripsi, Upload Foto
+Tombol: Kirim Laporan
+
+Data Pengaduan (Admin & Petugas)
+Tabel daftar pengaduan
+Filter berdasarkan status (Baru, Proses, Selesai)
+Aksi: Lihat detail / Update status
+
+Halaman Detail Laporan
+Menampilkan semua info pengaduan
+Riwayat tindak lanjut
+Kolom komentar admin/petugas
+
+Halaman Profil
+Data akun pengguna
+Edit profil dan ubah password
+
+Footer / Copyright
+“© 2025 Sistem Pengaduan Masyarakat — All Rights Reserved”
+
+🧠 Tampilan Visual (Modern Clean)
+Banyak white space agar bersih
+Rounded corner pada semua card dan tombol
+Shadow lembut di card/form
+Gunakan font sans-serif modern seperti Poppins atau Inter
+Ikon dari Material Symbols / Lucide Icons
+Layout modular agar mudah diubah nanti di kode HTML/CSS

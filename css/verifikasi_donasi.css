@@ -1,0 +1,161 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #e6ebf5; /* LightSteelBlue lembut */
+  color: #2c3e50;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.container h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+/* Tombol Kembali */
+.btn-back {
+  display: inline-block;
+  background: #b0c4de; /* LightSteelBlue */
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.btn-back:hover {
+  background: #a0b9d8;
+  transform: scale(1.03);
+}
+
+/* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+th {
+  background: #b0c4de; /* LightSteelBlue */
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #f5f7fa;
+}
+
+tr:hover {
+  background: #d1e0f0;
+  transition: 0.3s ease;
+}
+
+/* Link Lihat Bukti */
+td a {
+  color: #4682b4;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+/* Form Verifikasi */
+form select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+form select:focus {
+  outline: none;
+  border-color: #4682b4;
+  box-shadow: 0 0 5px rgba(70, 130, 180, 0.3);
+}
+
+form button {
+  padding: 6px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 6px;
+  background: #4682b4;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  background: #315f86;
+  transform: scale(1.05);
+}
+
+/* Tombol Delete */
+.btn-delete {
+  padding: 6px 12px;
+  background: #e53935; /* Merah aksen */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-left: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+  background: #c62828;
+  transform: scale(1.05);
+}
+
+/* Status selesai */
+em {
+  color: #888;
+  font-style: italic;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  table,
+  th,
+  td {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+
+  form select,
+  form button {
+    font-size: 0.85rem;
+    padding: 5px 8px;
+  }
+}

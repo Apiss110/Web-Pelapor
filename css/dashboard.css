@@ -1,0 +1,250 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f5f7fa; /* putih kebiruan */
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #b0c4de; /* LightSteelBlue */
+  padding: 15px 30px;
+  color: #2c3e50;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  height: 50px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05) rotate(5deg);
+}
+
+.nav-left h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.nav-right a {
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #2c3e50;
+  padding: 6px 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-right a.btn-logout {
+  background: #4682b4;
+  color: #fff;
+}
+
+.nav-right a:hover {
+  background: rgba(70, 130, 180, 0.1);
+}
+
+/* Container */
+/* Container */
+.container {
+  max-width: 1200px; /* batasi lebar agar rapi */
+  margin: 30px auto; /* center */
+  padding: 0 20px; /* jarak dari tepi layar */
+}
+
+/* Dashboard Header */
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+  color: #2c3e50;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.dashboard-header p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Admin Panel Grid */
+.admin-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px; /* jarak antar card */
+}
+
+/* Card Modern */
+.admin-panel .card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-panel .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+  background: #d1e0f0; /* sedikit lebih terang saat hover */
+}
+
+.admin-panel .card h3 {
+  color: #2c3e50;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.admin-panel .card p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* Tombol Card */
+.admin-panel .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #4682b4; /* Steel Blue */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.admin-panel .btn:hover {
+  background: #315f86;
+  transform: scale(1.05);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .admin-panel {
+    gap: 20px;
+  }
+}
+
+/* Dashboard Header */
+.dashboard-header h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.add-btn {
+  display: inline-block;
+  background: #43a047;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #2e7d32;
+}
+
+/* Grid & Card Donasi */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+  background: #d1e0f0; /* sedikit lebih terang saat hover */
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #2c3e50;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+/* Tombol card */
+.btn {
+  display: inline-block;
+  padding: 8px 15px;
+  background: linear-gradient(135deg, #5c6bc0, #64b5f6);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin: 3px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-delete {
+  background: #e53935;
+}
+
+.btn-delete:hover {
+  opacity: 0.85;
+}

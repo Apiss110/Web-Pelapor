@@ -1,0 +1,307 @@
+:root {
+  --primary: #b0c4de;
+  --dark: #1c2c44;
+  --accent: #ffc857;
+  --light: #f5f8fc;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background: var(--light);
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo img {
+  width: 75px;
+  height: 50px;
+}
+.logo-text h1 {
+  color: var(--dark);
+  font-size: 22px;
+  margin-bottom: 2px;
+}
+.logo-text p {
+  font-size: 13px;
+  color: #555;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #2a4f7c;
+}
+
+/* AUTH BUTTONS */
+.auth-buttons a {
+  text-decoration: none;
+  border: 1.5px solid var(--dark);
+  border-radius: 8px;
+  padding: 8px 18px;
+  margin-left: 8px;
+  font-weight: 500;
+  color: var(--dark);
+  transition: 0.3s;
+}
+
+.auth-buttons a.primary {
+  background: var(--dark);
+  color: white;
+}
+
+.auth-buttons a.logout-btn {
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.auth-buttons a.logout-btn:hover {
+  background: #e74c3c;
+  color: white;
+}
+
+.auth-buttons a:hover {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 80px 140px; /* padding bawah besar untuk wave */
+  background: linear-gradient(180deg, #b0c4de 0%, #9bb7d3 100%);
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+.hero-text {
+  max-width: 550px;
+  position: relative;
+  z-index: 2;
+}
+.hero-text h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.hero-text p {
+  margin: 20px 0 30px;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-yellow {
+  background: var(--accent);
+  color: #333;
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-yellow:hover {
+  background: #ffb833;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid white;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-outline:hover {
+  background: white;
+  color: var(--dark);
+  transform: translateY(-2px);
+}
+
+.hero-img img {
+  width: 480px;
+  max-width: 100%;
+  animation: float 4s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* --- WAVE DUA LAPIS --- */
+.wave-wrapper {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 180px;
+  pointer-events: none;
+  z-index: 1;
+}
+.wave-wrapper svg {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.wave-bg {
+  z-index: 1;
+  opacity: 1;
+  transform: translateY(10px) scaleX(1.02);
+}
+.wave-fg {
+  z-index: 2;
+  opacity: 1;
+}
+
+@keyframes waveFloat {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-6px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.wave-bg,
+.wave-fg {
+  animation: waveFloat 12s linear infinite;
+}
+
+/* BENEFIT SECTION */
+.benefit-section {
+  text-align: center;
+  padding: 100px 60px;
+  background: var(--light);
+}
+.benefit-section h2 {
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+.benefit-section h2 span {
+  color: #3d5a80;
+}
+.benefit-section p {
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.benefit-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.benefit-card i {
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+.benefit-card h3 {
+  font-size: 1.2rem;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+.benefit-card p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--dark);
+  color: white;
+  font-size: 0.9rem;
+}
+
+/* SCROLL FADE-IN */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 30px;
+    flex-wrap: wrap;
+  }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 80px 30px 120px;
+  }
+  .hero-buttons {
+    justify-content: center;
+  }
+  .hero-img {
+    margin-top: 40px;
+  }
+  .wave-wrapper {
+    height: 140px;
+    bottom: -4px;
+  }
+}

@@ -1,0 +1,237 @@
+/* Reset default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body with gradient background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #a4c5e8; /* sesuai gambar baru */
+  margin: 0;
+}
+
+/* Login */
+
+.login-container {
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+}
+.login-box {
+  background-color: #e1e6ee;
+  border-radius: 10px;
+  padding: 25px 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 350px;
+}
+.logo img {
+  width: 192px;
+  height: 96px;
+  margin-bottom: 10px;
+}
+
+form input[type="email"],
+form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: left;
+  justify-content: start;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+.btn-login {
+  width: 100%;
+  background-color: #6c9ae4;
+  color: white;
+  border: none;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.btn-login:hover {
+  background-color: #5482d9;
+}
+.divider {
+  margin: 20px 0 15px;
+  color: #475569;
+}
+.btn-google {
+  background-color: white;
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(100, 100, 100, 0.15);
+  border: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  gap: 8px;
+}
+.btn-google img {
+  width: 20px;
+}
+.signup-text {
+  font-size: 12px;
+  color: #475569;
+  margin-top: 20px;
+}
+.signup-text a {
+  color: #6c9ae4;
+  text-decoration: none;
+}
+.signup-text a:hover {
+  text-decoration: underline;
+}
+.error {
+  color: #d93025;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+/* Login END */
+
+/* Daftar */
+.register-container {
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+}
+
+.register-box {
+  background-color: #d0dde9;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 13px rgba(0, 0, 0, 0.12);
+  width: 350px;
+  text-align: center;
+}
+
+.register-box img {
+  width: 192px;
+  height: 96px;
+  margin-bottom: 8px;
+}
+
+.register-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register-box input {
+  padding: 10px 12px;
+  border-radius: 3px;
+  border: 1px solid #b5bedb;
+  font-size: 14px;
+  outline-offset: 0;
+  outline-color: transparent;
+  transition: outline-color 0.3s ease;
+}
+
+.register-box input:focus {
+  outline-color: #7a9cc9;
+  border-color: #7a9cc9;
+}
+
+.register-box button.btn-register {
+  margin-top: 10px;
+  background-color: #7a9cc9;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 0;
+  font-weight: 600;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-box button.btn-register:hover {
+  background-color: #6791c6;
+}
+
+.divider {
+  margin: 20px 0 15px;
+  color: #3f4a6a;
+  font-weight: 600;
+}
+
+.btn-google-reg {
+  background-color: white;
+  width: 100%;
+  padding: 3px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(100, 100, 100, 0.15);
+  border: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  gap: 8px;
+}
+.btn-google-reg img {
+  width: 20px;
+  height: 20px;
+  margin-top: 10px;
+}
+
+.footer-text {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #3f4a6a;
+  font-weight: 600;
+}
+
+.footer-text a {
+  color: #7a9cc9;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #a94442;
+  background-color: #f2dede;
+  border: 1px solid #ebccd1;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.success-message {
+  color: #3c763d;
+  background-color: #dff0d8;
+  border: 1px solid #d6e9c6;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
